@@ -1,0 +1,6 @@
+<!-- res/drawable/message_bubble_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#E0E0E0" /> <!-- Màu nền cho bong bóng chat -->
+    <corners android:radius="12dp" />
+</shape>

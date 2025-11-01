@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/message_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <!-- Avatar -->
+    <ImageView
+        android:id="@+id/imgAvatar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="8dp"
+        android:contentDescription="@string/avatar_description"
+        tools:srcCompat="@mipmap/ic_launcher_round" />
+
+    <!-- Khung chứa tin nhắn -->
+    <LinearLayout
+        android:id="@+id/message_bubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/message_bubble_background"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- Tin nhắn văn bản giới thiệu -->
+        <TextView
+            android:id="@+id/txtMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            tools:text="" />
+
+        <!-- ======================================================== -->
+        <!-- BẮT BUỘC: THÊM RECYCLERVIEW SẢN PHẨM VÀO ĐÂY -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvProductSuggestions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:clipToPadding="false"
+            android:paddingStart="0dp"
+            android:paddingEnd="8dp"/>
+        <!-- ======================================================== -->
+
+        <!-- Thời gian -->
+        <TextView
+            android:id="@+id/txtTimestamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/dark_gray"
+            android:textSize="10sp"
+            tools:ignore="SmallSp"
+            tools:text="10:00 AM" />
+    </LinearLayout>
+</LinearLayout>
